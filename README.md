@@ -2,6 +2,13 @@
 
 Nextcloud app that removes a **public link share** (the link only — the files stay on the server) when its password is brute-forced more than a configurable number of times.
 
+## Screenshots
+
+![01-sharing-sidebar.png](screenshots/01-sharing-sidebar.png)
+![02-share-guard-enabled.png](screenshots/02-share-guard-enabled.png)
+![03-share-guard-disabled.png](screenshots/03-share-guard-disabled.png)
+![04-files-overview.png](screenshots/04-files-overview.png)
+
 ## Features
 
 - Per-share checkbox in the sharing sidebar: *"Remove the share if the password is brute-forced"*

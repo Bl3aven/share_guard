@@ -1,5 +1,0 @@
-.share-guard { margin-top: 8px; font-size: 13px; }
-.share-guard__label, .share-guard__max { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
-.share-guard__maxinput { width: 64px; padding: 2px 4px; }
-.share-guard--muted { opacity: .7; }
-.share-guard__note { opacity: .75; font-size: 12px; margin-top: 4px; }
