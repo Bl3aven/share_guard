@@ -1,0 +1,5 @@
+*.key
+*.crt
+*.tar.gz
+*.sha512
+node_modules/
